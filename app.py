@@ -26,6 +26,7 @@ def sh(cmd): subprocess.check_call(cmd, shell=True)
 
 flash_attention_wheel = hf_hub_download(
         repo_id="alexnasa/flash-attn-3",
+        repo_type="model",
         filename="flash_attn_3-3.0.0b1-cp39-abi3-linux_x86_64.whl",
     )
 
