@@ -1,0 +1,13 @@
+tqdm
+librosa==0.10.2.post1
+peft==0.15.1
+transformers==4.52.3
+scipy==1.14.0
+numpy==1.26.4 
+xfuser==0.4.1
+ftfy
+einops
+omegaconf
+torchvision
+ninja
+flash-attn-3 @ https://github.com/OutofAi/PyTorch3D-wheels/releases/download/0.7.8/flash_attn_3-3.0.0b1-cp39-abi3-linux_x86_64.whl
