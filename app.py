@@ -686,7 +686,7 @@ with gr.Blocks(css=css, theme=theme) as demo:
                         [
                             "examples/images/female-002.png",
                             "examples/audios/nature.wav",
-                            "A animation video of a woman speaking and sometimes looking directly to the camera and moving her eyes and pupils and head accordingly and turning and looking at the camera and looking away from the camera based on her movements, standing in the woods, with dynamic and rhythmic and extensive hand gestures that complement his speech. Her hands are clearly visible, independent, and unobstructed. Her facial expressions are expressive and full of emotion, enhancing the delivery.The camera is a bit shaky, capturing sharp, clear movements and a focused, engaging presence.The background is active and animated and the trees are moving due to the strong wind which is affecting her hair as well",
+                            "A realistic video of a woman speaking and sometimes looking directly to the camera and moving her eyes and pupils and head accordingly and turning and looking at the camera and looking away from the camera based on her movements, standing in the woods, with dynamic and rhythmic and extensive hand gestures that complement his speech. His hands are clearly visible, independent, and unobstructed. His facial expressions are expressive and full of emotion, enhancing the delivery. The camera remains steady, capturing sharp, clear movements and a focused, engaging presence.",
                             10
                         ],
                     ],
