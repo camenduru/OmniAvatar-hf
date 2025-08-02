@@ -642,9 +642,6 @@ with gr.Blocks(css=css, theme=theme) as demo:
                 HF Space by :<a href="https://twitter.com/alexandernasa/" style="display: inline-block; vertical-align: middle; margin-left: 0.5em;">
                     <img src="https://img.shields.io/twitter/url/https/twitter.com/cloudposse.svg?style=social&label=Follow Me" alt="GitHub Repo">
                 </a>
-            </div>
-
-            <div style="text-align: left;">
                 <a href="https://huggingface.co/alexnasa">
                     <img src="https://huggingface.co/datasets/huggingface/badges/resolve/main/follow-me-on-HF-sm-dark.svg" alt="Follow me on HF">
                 </a>
@@ -674,12 +671,6 @@ with gr.Blocks(css=css, theme=theme) as demo:
                 
                 examples = gr.Examples(                    
                     examples=[ 
-                        [
-                            "examples/images/female-002.png",
-                            "examples/audios/mushroom.wav",
-                            "A realistic video of a woman speaking and sometimes looking directly to the camera, sitting on a sofa, with dynamic and rhythmic and extensive hand gestures that complement his speech. His hands are clearly visible, independent, and unobstructed. His facial expressions are expressive and full of emotion, enhancing the delivery. The camera remains steady, capturing sharp, clear movements and a focused, engaging presence.",
-                            7
-                        ], 
                         [
                             "examples/images/male-001.png",
                             "examples/audios/reality.wav",
