@@ -24,12 +24,12 @@ reload_cfg: true
 sp_size: 1
 seed: 42
 image_sizes_720:
-- - 400
-  - 720
+# - - 400
+#   - 720
 # - - 720 commented out due duration needed on HF
 #   - 720
-# - - 720
-#   - 400
+- - 720
+  - 400
 image_sizes_1280:
 - - 720
   - 720
