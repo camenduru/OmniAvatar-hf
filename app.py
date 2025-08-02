@@ -673,8 +673,8 @@ with gr.Blocks(css=css, theme=theme) as demo:
                     examples=[ 
                         [
                             "examples/images/male-001.png",
-                            "examples/audios/reality.wav",
-                            "A realistic video of a man moving his hands extensively and speaking and moving his eyes and pupils accordingly. The motion of his hands matches his speech. His facial expressions are expressive and full of emotion, enhancing the delivery. The camera remains steady, capturing sharp, clear movements and a focused, engaging presence.",
+                            "examples/audios/denial.wav",
+                            "A realistic video of a man speaking and sometimes looking directly to the camera and moving her eyes and pupils and head accordingly and turning and looking at the camera and looking away from the camera based on her movements, sitting on a sofa, with dynamic and rhythmic and extensive hand gestures that complement his speech. His hands are clearly visible, independent, and unobstructed. His facial expressions are expressive and full of emotion, enhancing the delivery. The camera remains steady, capturing sharp, clear movements and a focused, engaging presence.",
                             9
                         ],
                         [
