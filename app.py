@@ -675,7 +675,7 @@ with gr.Blocks(css=css, theme=theme) as demo:
                             "examples/images/male-001.png",
                             "examples/audios/denial.wav",
                             "A realistic video of a man speaking and sometimes looking directly to the camera and moving her eyes and pupils and head accordingly and he shakes his head in disappointment and tell look stright into the camera , with dynamic and rhythmic and extensive hand gestures that complement his speech. His hands are clearly visible, independent, and unobstructed. His facial expressions are expressive and full of emotion, enhancing the delivery. The camera remains steady, capturing sharp, clear movements and a focused, engaging presence.",
-                            9
+                            12
                         ],
                         [
                             "examples/images/female-001.png",
