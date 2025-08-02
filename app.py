@@ -665,7 +665,7 @@ with gr.Blocks(css=css, theme=theme) as demo:
                 time_required = gr.Text(value="⌚ Zero GPU Required: --", show_label=False)
                 infer_btn = gr.Button("🦜 Avatar Me", variant="primary")
                 with gr.Accordion("Advanced Settings", open=False):
-                    text_input = gr.Textbox(label="Prompt Text", lines=4, value="A realistic video of a person speaking directly to the camera on a sofa, with dynamic and rhythmic hand gestures that complement their speech. Their hands are clearly visible, independent, and unobstructed. Their facial expressions are expressive and full of emotion, enhancing the delivery. The camera remains steady, capturing sharp, clear movements and a focused, engaging presence.")
+                    text_input = gr.Textbox(label="Video Prompt", lines=6, value="A realistic video of a man speaking and sometimes looking directly to the camera and moving her eyes and pupils and head accordingly and he shakes his head in disappointment and tell look stright into the camera , with dynamic and rhythmic and extensive hand gestures that complement his speech. His hands are clearly visible, independent, and unobstructed. His facial expressions are expressive and full of emotion, enhancing the delivery. The camera remains steady, capturing sharp, clear movements and a focused, engaging presence.")
 
             with gr.Column():
                 
@@ -683,12 +683,6 @@ with gr.Blocks(css=css, theme=theme) as demo:
                             "A realistic video of a woman speaking and sometimes looking directly to the camera and moving her eyes and pupils and head accordingly and turning and looking at the camera and looking away from the camera based on her movements, sitting on a sofa, with dynamic and rhythmic and extensive hand gestures that complement his speech. His hands are clearly visible, independent, and unobstructed. His facial expressions are expressive and full of emotion, enhancing the delivery. The camera remains steady, capturing sharp, clear movements and a focused, engaging presence.",
                             14
                         ],
-                        [
-                            "examples/images/female-002.png",
-                            "examples/audios/river.wav",
-                            "A realistic video of a woman speaking and looking at the camera and speaking and moving her hands accorindgly, she sometimes turns out and pointing at the trees behind her and the tree are moving quite extensively due to the wind",
-                            7
-                        ], 
                     ],
                     inputs=[image_input, audio_input, text_input, num_steps],
                     outputs=[output_video],
