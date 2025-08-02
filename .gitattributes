@@ -41,3 +41,4 @@ examples/audios/reality.wav filter=lfs diff=lfs merge=lfs -text
 examples/images/female-002.png filter=lfs diff=lfs merge=lfs -text
 examples/audios/script.wav filter=lfs diff=lfs merge=lfs -text
 examples/audios/river.wav filter=lfs diff=lfs merge=lfs -text
+examples/audios/nature.wav filter=lfs diff=lfs merge=lfs -text
