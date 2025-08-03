@@ -1,8 +1,8 @@
 ---
 title: OmniAvatar
 emoji: 🐨
-colorFrom: indigo
-colorTo: yellow
+colorFrom: yellow
+colorTo: green
 sdk: gradio
 sdk_version: 5.36.2
 app_file: app.py
