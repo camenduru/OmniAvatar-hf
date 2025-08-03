@@ -1,7 +1,7 @@
 ---
 title: OmniAvatar
-emoji: 🏆🏆🏆🏆🏆🏆
-colorFrom: gray
+emoji: 🐨
+colorFrom: indigo
 colorTo: yellow
 sdk: gradio
 sdk_version: 5.36.2
