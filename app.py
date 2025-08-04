@@ -628,22 +628,18 @@ with gr.Blocks(css=css, theme=theme) as demo:
 
 
     with gr.Column(elem_id="col-container"):
+        gr.Markdown("# OmniAvatar")
+        gr.Markdown("Efficient Audio-Driven Avatar Video Generation with Adaptive Body Animation,[[model 14B]](https://huggingface.co/OmniAvatar/OmniAvatar-14B)")
+
         gr.HTML(
             """
             <div style="text-align: left;">
-                <p style="font-size:16px; display: inline; margin: 0;">
-                    <strong>OmniAvatar</strong> – Efficient Audio-Driven Avatar Video Generation with Adaptive Body Animation
-                </p>
-                <a href="https://github.com/Omni-Avatar/OmniAvatar" style="display: inline-block; vertical-align: middle; margin-left: 0.5em;">
-                    <img src="https://img.shields.io/badge/GitHub-Repo-blue" alt="GitHub Repo">
-                </a>
-            </div>
-            <div style="text-align: left;">
-                HF Space by :<a href="https://twitter.com/alexandernasa/" style="display: inline-block; vertical-align: middle; margin-left: 0.5em;">
-                    <img src="https://img.shields.io/twitter/url/https/twitter.com/cloudposse.svg?style=social&label=Follow Me" alt="GitHub Repo">
-                </a>
+                <strong>HF Space by:</strong>
                 <a href="https://huggingface.co/alexnasa" style="display: inline-block; vertical-align: middle; margin-left: 0.5em;">
                     <img src="https://huggingface.co/datasets/huggingface/badges/resolve/main/follow-me-on-HF-sm-dark.svg" alt="Follow me on HF">
+                </a>
+                <a href="https://twitter.com/alexandernasa/" style="display: inline-block; vertical-align: middle; margin-left: 0.5em;">
+                    <img src="https://img.shields.io/twitter/url/https/twitter.com/cloudposse.svg?style=social&label=Follow Me on X" alt="GitHub Repo">
                 </a>
             </div>
 
