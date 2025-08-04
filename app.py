@@ -659,7 +659,7 @@ with gr.Blocks(css=css, theme=theme) as demo:
             with gr.Column():
                 
                 output_video = gr.Video(label="Avatar", height=512)
-                num_steps = gr.Slider(1, 50, value=8, step=1, label="Steps")
+                num_steps = gr.Slider(4, 50, value=8, step=1, label="Steps")
                 time_required = gr.Text(value="⌚ Zero GPU Required: --", show_label=False)
                 infer_btn = gr.Button("🦜 Avatar Me", variant="primary")
                 with gr.Accordion("Advanced Settings", open=False):
@@ -687,12 +687,12 @@ with gr.Blocks(css=css, theme=theme) as demo:
                             "A realistic video of a woman speaking and sometimes looking directly to the camera and moving her eyes and pupils and head accordingly and turning and looking at the camera and looking away from the camera based on her movements, standing in the woods, with dynamic and rhythmic and extensive hand gestures that complement his speech. Her hands are clearly visible, independent, and unobstructed. Her facial expressions are expressive and full of emotion, enhancing the delivery. The camera remains steady, capturing sharp, clear movements and a focused, engaging presence.",
                             10
                         ],
-                        [
-                            "examples/images/female-003.png",
-                            "examples/audios/matcha.wav",
-                            "A realistic video of a sad woman speaking and sometimes looking directly to the camera and moving her eyes and pupils and head accordingly and turning and looking at the camera and looking away from the camera based on her movements, touching a glass in front of her, with dynamic and rhythmic and extensive hand gestures that complement his speech. Her hands are clearly visible, independent, and unobstructed. Her facial expressions are expressive and full of emotion, enhancing the delivery. The camera remains steady, capturing sharp, clear movements and a focused, engaging presence.",
-                            20
-                        ],
+                        # [
+                        #     "examples/images/female-003.png",
+                        #     "examples/audios/matcha.wav",
+                        #     "A realistic video of a sad woman speaking and sometimes looking directly to the camera and moving her eyes and pupils and head accordingly and turning and looking at the camera and looking away from the camera based on her movements, touching a glass in front of her, with dynamic and rhythmic and extensive hand gestures that complement his speech. Her hands are clearly visible, independent, and unobstructed. Her facial expressions are expressive and full of emotion, enhancing the delivery. The camera remains steady, capturing sharp, clear movements and a focused, engaging presence.",
+                        #     20
+                        # ],
                     ],
                     inputs=[image_input, audio_input, text_input, num_steps],
                     outputs=[output_video],
