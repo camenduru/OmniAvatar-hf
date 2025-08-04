@@ -256,7 +256,7 @@ class WanVideoPipeline(BasePipeline):
 
             # Inference
             noise_pred_posi = self.dit(latents, timestep=timestep, **prompt_emb_posi, **image_emb, **audio_emb, **tea_cache_posi, **extra_input)
-            print(f'noise_pred_posi:{noise_pred_posi.dtype}')
+
             if cfg_scale != 1.0:
                 audio_emb_uc = {}
                 for key in audio_emb.keys():
