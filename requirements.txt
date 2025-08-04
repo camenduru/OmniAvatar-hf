@@ -1,3 +1,5 @@
+git+https://github.com/huggingface/diffusers.git@3a23d941f559759195dd30b5d206008f9e34f2bb
+
 tqdm
 librosa==0.10.2.post1
 peft==0.15.1
