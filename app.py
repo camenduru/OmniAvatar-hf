@@ -691,7 +691,7 @@ with gr.Blocks(css=css, theme=theme) as demo:
                             "examples/images/female-003.png",
                             "examples/audios/matcha.wav",
                             "A realistic video of a sad woman speaking and sometimes looking directly to the camera and moving her eyes and pupils and head accordingly and turning and looking at the camera and looking away from the camera based on her movements, touching a glass in front of her, with dynamic and rhythmic and extensive hand gestures that complement his speech. Her hands are clearly visible, independent, and unobstructed. Her facial expressions are expressive and full of emotion, enhancing the delivery. The camera remains steady, capturing sharp, clear movements and a focused, engaging presence.",
-                            14
+                            20
                         ],
                     ],
                     inputs=[image_input, audio_input, text_input, num_steps],
