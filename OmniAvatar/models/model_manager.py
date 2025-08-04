@@ -1,7 +1,7 @@
 import os, torch, json, importlib
 from typing import List
 import torch.nn as nn
-from ..configs.model_config import model_loader_configs, huggingface_model_loader_configs
+from ..configs.model_config import model_loader_configs
 from ..utils.io_utils import load_state_dict, init_weights_on_device, hash_state_dict_keys, split_state_dict_with_prefix, smart_load_weights
 
 class GeneralLoRAFromPeft:
