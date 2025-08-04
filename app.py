@@ -643,9 +643,9 @@ with gr.Blocks(css=css, theme=theme) as demo:
                 <a href="https://twitter.com/alexandernasa/" style="display: inline-block; vertical-align: middle; margin-left: 0.5em;">
                     <img src="https://img.shields.io/twitter/url/https/twitter.com/cloudposse.svg?style=social&label=Follow Me" alt="GitHub Repo">
                 </a>
-                <a href="https://huggingface.co/alexnasa" style="display: inline-block; vertical-align: middle; margin-left: 0.5em;">
-                    <img src="https://huggingface.co/datasets/huggingface/badges/resolve/main/follow-me-on-HF-sm.svg" alt="Follow me on HF">
-                </a>
+                # <a href="https://huggingface.co/alexnasa" style="display: inline-block; vertical-align: middle; margin-left: 0.5em;">
+                #     <img src="https://huggingface.co/datasets/huggingface/badges/resolve/main/follow-me-on-HF-sm.svg" alt="Follow me on HF">
+                # </a>
             </div>
 
             """
@@ -694,7 +694,7 @@ with gr.Blocks(css=css, theme=theme) as demo:
                             "examples/images/female-003.png",
                             "examples/audios/matcha.wav",
                             "A realistic video of a sad woman speaking and sometimes looking directly to the camera and moving her eyes and pupils and head accordingly and turning and looking at the camera and looking away from the camera based on her movements, touching a glass in front of her, with dynamic and rhythmic and extensive hand gestures that complement his speech. Her hands are clearly visible, independent, and unobstructed. Her facial expressions are expressive and full of emotion, enhancing the delivery. The camera remains steady, capturing sharp, clear movements and a focused, engaging presence.",
-                            10
+                            14
                         ],
                     ],
                     inputs=[image_input, audio_input, text_input, num_steps],
